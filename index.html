@@ -5,7 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bean Scene Coffee</title>
-    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet/less" type="text/css" href="css/app.less" />
+    <script src="https://cdn.jsdelivr.net/npm/less" ></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
@@ -36,9 +37,9 @@
 
                     <menu>
                         <li><a href="#">Home</a></li>
-                        <li><a href="#">Menu</a></li>
-                        <li><a href="#">About us</a></li>
-                        <li><a href="#">Contact us</a></li>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About us</a></li>
+                        <li><a href="#contact">Contact us</a></li>
                     </menu>
 
                     <aside>
@@ -64,23 +65,23 @@
             </div>
         </div>
     </section>
-    <section class="explore_coffee">
+    <section class="explore_coffee" id="about">
         <div class="container">
-            <nav class="discover">
-                <h1 class="animate__animated animate__fadeInLeftBig wow">Discover the best coffee</h1>
+            <nav class="discover animate__animated animate__fadeInLeft wow">
+                <h1 >Discover the best coffee</h1>
 
-                <p class="animate__animated animate__fadeInLeft wow">Bean Scene is a coffee shop that provides you with
+                <p >Bean Scene is a coffee shop that provides you with
                     quality coffee that helps boost your productivity and helps build your mood. Having a cup of coffee
                     is good, but having a cup of real coffee is greater. There is no doubt that you will enjoy this
                     coffee more than others you have ever tasted.</p>
 
-                <a href="#" class="animate__animated animate__fadeInLeftBig wow">Learn More</a>
+                <button><a href="#">Learn More</a></button>
             </nav>
             <img src="img/coffee.svg" alt="coffee" class="animate__animated animate__fadeInRightBig wow">
         </div>
         <img src="img/waterfall.svg" alt="waterfall" class="animate__animated animate__fadeInLeftBig wow">
     </section>
-    <section class="enjoying">
+    <section class="enjoying" id="menu">
         <div class="container">
             <h1 class="animate__animated animate__fadeInDown wow">Enjoy a new blend of coffee style</h1>
 
@@ -188,7 +189,7 @@
         </div>
         <img src="img/blacst_right.svg" alt="blacst_right">
     </section>
-    <section class="order">
+    <section class="order" id="contact">
         <div class="layer">
             <nav class="text">
                 <h1 class="animate__animated animate__fadeIn wow">Get a chance to have an morning</h1>
